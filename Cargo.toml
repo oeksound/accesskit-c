@@ -43,3 +43,9 @@ opt-level = "z"
 codegen-units = 1
 panic = "abort"
 debug = true
+
+[patch.crates-io]
+accesskit = { git = "https://github.com/oeksound/accesskit", branch = "unique-classnames-2" }
+accesskit_consumer = { git = "https://github.com/oeksound/accesskit", branch = "unique-classnames-2" }
+accesskit_macos = { git = "https://github.com/oeksound/accesskit", branch = "unique-classnames-2" }
+objc2 = { git = "https://github.com/oeksound/objc2", branch = "unique-class-names" }
